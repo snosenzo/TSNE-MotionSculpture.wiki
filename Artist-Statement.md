@@ -6,13 +6,20 @@ Aside from the gifs and images in this repository the project is actually the ap
 
 There are also a few different modes of viewing the visualization. There are options in the GUI that make the last 10 points in each path connect to one another in random order, and there is another option that allows for hiding the path as well. Having everything turned off allows the user to see only the final points in the 3D space. 
 
+Connections and paths:
 ![connections with paths](https://github.com/snosenzo/TSNE-MotionSculpture/blob/master/assets/connections.png)
 
+
+Just connections:
 ![just connections](https://github.com/snosenzo/TSNE-MotionSculpture/blob/master/assets/connections1.png)
 
-![just paths]((https://github.com/snosenzo/TSNE-MotionSculpture/blob/master/assets/overallpaths.png)
 
-![just points]((https://github.com/snosenzo/TSNE-MotionSculpture/blob/master/assets/justpoints.png)
+Just paths:
+![just paths](https://github.com/snosenzo/TSNE-MotionSculpture/blob/master/assets/overallpaths.png)
+
+
+Just points:
+![just points](https://github.com/snosenzo/TSNE-MotionSculpture/blob/master/assets/justpoints.png)
 
 ## Explanation of some terms:
   **Word Embedding** - This is a numerical representation (usually a list of decimal numbers, a vector) of what a word means in the context from which it is taken. In this case, these word embeddings are based of the wikipedia corpus. The algorithm that turns an input body of text (corpus) into this collection of embeddings for each word in that corpus, is called Word2Vec. The embeddings of different words can then be compared with distance (or other metrics) computations to find how close their meanings are. For example: if two word vectors are close to each other then it usually signifies that their meanings are also close. The purpose of this algorithm is to be able to group words together based on their meanings inside of a vectorspace. 
