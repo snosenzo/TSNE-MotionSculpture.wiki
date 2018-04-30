@@ -27,6 +27,15 @@ Just points:
 
 The colors for the piece are somewhat arbitrary. I initially wanted it to just be functional so I made the colors for all of the different points be random so that you could see a path and find the corresponding point. I thought that I would figure out the colors after I perfected the actual form of the piece. See the [Future Additions section](https://github.com/snosenzo/TSNE-MotionSculpture/wiki/Future-Additions-and-Enhancements).
 
+One thing that was a little out of my control is the fact that the t-SNE algorithm is implemented to initialize itself to a random seed. So every time the algorithm is run, it results in a (slightly) different shape. I would be able to control this by having the points preprocessed.  
+
+The three view options were mostly as a prototyping method so that I could experiment with different looks for the program. 
+
+The paths were the original option. It wouldn't be a motion sculpture without them. I chose to make them so thin because when they were thicker the result looked a little less clean and more like someone was drawing with crayons in 3D space. The paths themselves are formed from curves rather than straight lines so that they aren't jagged and jarring. I wanted the forms to be smooth like in the Tensorflow embedding projector project.
+
+The connections option was to show what kind of volume the the points would take up it they'd been turned into an actual mesh. However It does cloud a lot of the form itself because the white is just white and doesn't have a real material that could give the depth of the lines. One thing that I'm open to exploring is giving those connections volume and seeing how they would interact as a material with an artificial light source.
+
+
 ## Explanation of some terms:
   **Word Embedding** - This is a numerical representation (usually a list of decimal numbers, a vector) of what a word means in the context from which it is taken. In this case, these word embeddings are based of the wikipedia corpus. The algorithm that turns an input body of text (corpus) into this collection of embeddings for each word in that corpus, is called Word2Vec. The embeddings of different words can then be compared with distance (or other metrics) computations to find how close their meanings are. For example: if two word vectors are close to each other then it usually signifies that their meanings are also close. The purpose of this algorithm is to be able to group words together based on their meanings inside of a vectorspace. 
 
