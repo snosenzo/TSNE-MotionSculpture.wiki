@@ -22,4 +22,5 @@ Future Future Enhancements:
 ### Making the thickness of the lines proportional to the point's speed at that point
   I would've liked the path lines to be a little more informational and actually show something about how the point was acting at that point. Making the thickness of the lines proportional to the speed I thought would be a good way of adding more volume to the actual sculpture part. However, if I did the mesh, then I would make a toggle between it and this as the resultant sculpture because I think that the forms would be a little too busy if they were together.
 
-### I think that if I had the meshes or the volumetric paths, lighting would be key in adding different color and bringing a real aesthetic to the piece. I have very little experience with this so I didn't think that I could do it in time. 
+### Lighting and Materials
+I think that if I had the meshes or the volumetric paths, lighting would be key in adding different color and bringing a real aesthetic to the piece. I have very little experience with this so I didn't think that I could do it in time. 
